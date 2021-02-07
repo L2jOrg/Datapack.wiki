@@ -1,8 +1,9 @@
 ## How does the project work ?
 
 * You can contribute on source code and datapack. 
-* Ask for an Access on Discord to Dev Team, then you will be able to do pull request.
-* Only with pull request. Then we will check the code to add it !
+* **Ask for an Access on Discord to Dev Team, then you will be able to do pull request.**
+* **Only with pull request. Then we will check the code to add it !**
+
 * We support Classic Kamael protocol 272 (dawn of heroes), 286 (tales untold), 306 (wild horizons).
 
 ## Report Bugs / Issues
