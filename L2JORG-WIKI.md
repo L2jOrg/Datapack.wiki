@@ -25,6 +25,6 @@ To report bugs please use Issues tab on GitHub: https://github.com/L2jOrg/Datapa
 
 ## Usefull links
 
-Source: https://github.com/L2jOrg/L2jOrg
-Client 272: https://mega.nz/file/L1RjzQYI#kX4hzx_qhXfqxk5NGW3tRQftn8Vtnk398EWbDSRHAGU
-Discord: https://discord.gg/RbPgE5V 
+* Source: https://github.com/L2jOrg/L2jOrg
+* Client 272: https://mega.nz/file/L1RjzQYI#kX4hzx_qhXfqxk5NGW3tRQftn8Vtnk398EWbDSRHAGU
+* Discord: https://discord.gg/RbPgE5V 
